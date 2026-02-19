@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OptiLux - See the world clearly with premium eyewear. Shop glasses, sunglasses, and contact lenses for men, women, and kids.">
+    <meta name="keywords" content="eyeglasses, optical store, premium eyewear, sunglasses, contact lenses, eye checkup, prescription glasses">
+    <meta name="author" content="OptiLux">
+    <title>OptiLux - See the World Clearly</title>
+    <!-- Google Fonts: Poppins for content, Montserrat for headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">
+                <img src="https://via.placeholder.com/40x40/007bff/ffffff?text=O" alt="OptiLux Logo" class="logo-icon"> OptiLux
+            </a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li class="dropdown">
+                    <a href="#categories">Categories <i class="fas fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#men-glasses">Men Glasses</a>
+                        <a href="#women-glasses">Women Glasses</a>
+                        <a href="#kids-glasses">Kids Glasses</a>
+                        <a href="#sunglasses">Sunglasses</a>
+                        <a href="#contact-lenses">Contact Lenses</a>
+                    </div>
+                </li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></button>
+                <a href="#" class="btn btn-primary">Login/Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div> <!-- For background image/overlay -->
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>See the World Clearly</h1>
+                <p>Experience unparalleled quality and style for less. Find your perfect pair with OptiLux.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-accent hero-btn">Shop Now</a>
+                    <span class="badge">Free Eye Checkup!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Why Choose Us Section -->
+        <section id="why-choose-us" class="section why-choose-us">
+            <div class="container">
+                <h2 class="section-title">Why Choose OptiLux?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-truck feature-icon"></i>
+                        <h3>Free Shipping</h3>
+                        <p>On all orders over $50.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-undo-alt feature-icon"></i>
+                        <h3>7 Days Return</h3>
+                        <p>Hassle-free returns & exchanges.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-certificate feature-icon"></i>
+                        <h3>100% Original</h3>
+                        <p>Guaranteed authentic products.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-lock feature-icon"></i>
+                        <h3>Secure Payment</h3>
+                        <p>Shop with confidence & security.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="products" class="section featured-products">
+            <div class="container">
+                <h2 class="section-title">Our Featured Products</h2>
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/cccccc/ffffff?text=Product+1" alt="Stylish Eyeglasses 1">
+                            <span class="discount-badge">20% OFF</span>
+                        </div>
+                        <h3>Classic Aviator</h3>
+                        <p class="price">$89.99 <span class="old-price">$112.50</span></p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/bbbbbb/ffffff?text=Product+2" alt="Stylish Eyeglasses 2">
+                            <span class="discount-badge">15% OFF</span>
+                        </div>
+                        <h3>Modern Wayfarer</h3>
+                        <p class="price">$74.99 <span class="old-price">$88.22</span></p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/aaaaaa/ffffff?text=Product+3" alt="Stylish Eyeglasses 3">
+                        </div>
+                        <h3>Kids' Fun Frames</h3>
+                        <p class="price">$59.99</p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/999999/ffffff?text=Product+4" alt="Stylish Eyeglasses 4">
+                            <span class="discount-badge">10% OFF</span>
+                        </div>
+                        <h3>Sporty Sunglasses</h3>
+                        <p class="price">$109.99 <span class="old-price">$122.21</span></p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/888888/ffffff?text=Product+5" alt="Stylish Eyeglasses 5">
+                        </div>
+                        <h3>Elegant Cat-Eye</h3>
+                        <p class="price">$95.00</p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/777777/ffffff?text=Product+6" alt="Stylish Eyeglasses 6">
+                            <span class="discount-badge">25% OFF</span>
+                        </div>
+                        <h3>Blue Light Blockers</h3>
+                        <p class="price">$65.00 <span class="old-price">$86.67</span></p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/666666/ffffff?text=Product+7" alt="Stylish Eyeglasses 7">
+                        </div>
+                        <h3>Disposable Lenses</h3>
+                        <p class="price">$30.00</p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://via.placeholder.com/300x200/555555/ffffff?text=Product+8" alt="Stylish Eyeglasses 8">
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+                        <h3>Reading Glasses</h3>
+                        <p class="price">$25.00 <span class="old-price">$50.00</span></p>
+                        <button class="btn btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="section categories">
+            <div class="container">
+                <h2 class="section-title">Explore Our Categories</h2>
+                <div class="categories-grid">
+                    <a href="#" class="category-card" id="men-glasses">
+                        <img src="https://via.placeholder.com/400x250/007bff/ffffff?text=Men+Glasses" alt="Men's Glasses">
+                        <h3>Men Glasses</h3>
+                    </a>
+                    <a href="#" class="category-card" id="women-glasses">
+                        <img src="https://via.placeholder.com/400x250/2196f3/ffffff?text=Women+Glasses" alt="Women's Glasses">
+                        <h3>Women Glasses</h3>
+                    </a>
+                    <a href="#" class="category-card" id="kids-glasses">
+                        <img src="https://via.placeholder.com/400x250/1976d2/ffffff?text=Kids+Glasses" alt="Kid's Glasses">
+                        <h3>Kids Glasses</h3>
+                    </a>
+                    <a href="#" class="category-card" id="sunglasses">
+                        <img src="https://via.placeholder.com/400x250/0d47a1/ffffff?text=Sunglasses" alt="Sunglasses">
+                        <h3>Sunglasses</h3>
+                    </a>
+                    <a href="#" class="category-card" id="contact-lenses">
+                        <img src="https://via.placeholder.com/400x250/42a5f5/ffffff?text=Contact+Lenses" alt="Contact Lenses">
+                        <h3>Contact Lenses</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section about-us bg-light">
+            <div class="container">
+                <h2 class="section-title">About OptiLux</h2>
+                <div class="about-content">
+                    <p>At OptiLux, we believe that everyone deserves to experience the world with perfect clarity and style. We are dedicated to providing a curated selection of premium eyewear, from sophisticated prescription glasses to trendy sunglasses and comfortable contact lenses, for men, women, and children.</p>
+                    <p>Our mission is to combine exceptional quality with an enjoyable shopping experience. We partner with leading manufacturers to ensure every product meets the highest standards of craftsmanship and durability. Our team of experienced opticians is always ready to assist you in finding the ideal eyewear that suits your vision needs and personal style. Discover the OptiLux difference – where clarity meets confidence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"OptiLux has transformed my vision experience. The staff was incredibly helpful, and my new glasses are both stylish and comfortable. Highly recommend!"</p>
+                        <p class="customer-name">- Jane D.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"Fantastic range of sunglasses! I found the perfect pair, and the checkout process was seamless. Great quality products at fair prices."</p>
+                        <p class="customer-name">- Mark S.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"I was impressed by the free eye checkup offer. The optician was thorough, and I received excellent advice for my contact lenses. A truly professional service."</p>
+                        <p class="customer-name">- Emily R.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-form-wrapper">
+                        <h3>Send us a message</h3>
+                        <form class="contact-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea placeholder="Your Message" rows="6"></textarea>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info-map">
+                        <h3>Contact Information</h3>
+                        <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:+1-123-456-7890">+1 (123) 456-7890</a></p>
+                        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:info@optilux.com">info@optilux.com</a></p>
+                        <p><i class="fas fa-map-marker-alt"></i> Address: 123 Optic Avenue, Suite 100, Vision City, VC 12345</p>
+                        <div id="map-placeholder">
+                            <!-- Google Map Embed Will Go Here -->
+                            <p class="map-note">Map placeholder. Replace with actual Google Map embed code.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>OptiLux</h4>
+                    <p>Your vision, our priority. Providing premium eyewear for a clearer tomorrow.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Business Hours</h4>
+                    <ul>
+                        <li>Mon - Fri: 9:00 AM - 6:00 PM</li>
+                        <li>Saturday: 10:00 AM - 4:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 OptiLux. All rights reserved.</p>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
